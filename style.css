@@ -1,0 +1,47 @@
+body {
+  background: linear-gradient(45deg, #ff4d6d, #000);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  overflow: hidden;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+h1 {
+  color: #ff004c;
+}
+
+button {
+  padding: 12px 26px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  margin: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#yes {
+  background: #ff004c;
+  color: white;
+}
+
+#no {
+  background: black;
+  color: white;
+}
+
+#status, #counter {
+  margin-top: 15px;
+  font-size: 18px;
+}
